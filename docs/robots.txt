@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://uerzer.github.io/higgsfield-guides/sitemap.xml
