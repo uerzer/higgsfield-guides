@@ -1,0 +1,20 @@
+# Higgsfield Guides
+
+> Practical Higgsfield guides: credit cost per usable clip, image-to-video setup, camera presets, character consistency, and when an aggregator beats going direct. Independent guides about Higgsfield (higgsfield.ai), an AI video generator. Disclosure: Higgsfield links are affiliate links and the author may earn a commission if readers subscribe through them. Prices and credit costs change — check higgsfield.ai before subscribing.
+
+## Guides
+
+- [Higgsfield Credits Explained: What One Usable Video Really Costs](https://uerzer.github.io/higgsfield-guides/01-higgsfield-credits-cost-per-video.html): Higgsfield sells plans as a monthly credit balance, and each generation spends credits depending on the model, duration and resolution. The number that
+- [Higgsfield Image to Video: Your First Clip, Step by Step](https://uerzer.github.io/higgsfield-guides/02-higgsfield-image-to-video-tutorial.html): Higgsfield's own image-to-video model is called DoP (Director of Photography). You give it one still image, pick a preset that defines the camera move or
+- [Higgsfield Camera Presets Explained: Which Move for Which Shot](https://uerzer.github.io/higgsfield-guides/03-higgsfield-camera-presets-explained.html): A camera preset is a ready-made camera move you pick from a menu instead of describing motion in words. Higgsfield's Camera Controls gallery lists dozens
+- [Same Character in Every Scene: A Higgsfield Consistency Workflow](https://uerzer.github.io/higgsfield-guides/04-higgsfield-character-consistency.html): The fastest way an AI short film falls apart is the lead character changing face between scenes. No tool guarantees identity across generations, but a
+- [Higgsfield vs Going Direct to Kling or Runway: When an Aggregator Wins](https://uerzer.github.io/higgsfield-guides/05-higgsfield-vs-going-direct.html): Higgsfield is an aggregator: one subscription and one credit balance across many third-party video models, plus its own tools (DoP image-to-video, camera
+- [Higgsfield Pricing: Every Plan Compared by Cost per Credit](https://uerzer.github.io/higgsfield-guides/06-higgsfield-pricing-plans-compared.html): Higgsfield's individual plans, as read from its published US price list in late December 2026, run from Starter at $19/month for 270 credits to Ultra at
+- [Higgsfield vs Runway: Same Clip, Two Credit Systems, Priced](https://uerzer.github.io/higgsfield-guides/07-higgsfield-vs-runway.html): Higgsfield and Runway both sell monthly credits and both carry third-party models, so the fair test is one shared clip priced both ways — not the credit
+- [Higgsfield Text-to-Video Tutorial: Your First Clip, Step by Step](https://uerzer.github.io/higgsfield-guides/08-higgsfield-text-to-video-tutorial.html): To make a video from text in Higgsfield: open Video, pick a text-to-video model, write one prompt that names the camera move first, then the subject, the
+
+## Optional
+
+- [Sitemap](https://uerzer.github.io/higgsfield-guides/sitemap.xml): all published guides
+- [RSS feed](https://uerzer.github.io/higgsfield-guides/feed.xml): new and updated guides
+- [Higgsfield](https://higgsfield.ai?fpr=uer-160650): official site (affiliate link)

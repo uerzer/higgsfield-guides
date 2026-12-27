@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://uerzer.github.io/higgsfield-guides/</loc></url>
-<url><loc>https://uerzer.github.io/higgsfield-guides/01-higgsfield-credits-cost-per-video.html</loc></url>
-<url><loc>https://uerzer.github.io/higgsfield-guides/02-higgsfield-image-to-video-tutorial.html</loc></url>
-<url><loc>https://uerzer.github.io/higgsfield-guides/03-higgsfield-camera-presets-explained.html</loc></url>
-<url><loc>https://uerzer.github.io/higgsfield-guides/04-higgsfield-character-consistency.html</loc></url>
-<url><loc>https://uerzer.github.io/higgsfield-guides/05-higgsfield-vs-going-direct.html</loc></url>
+<url><loc>https://uerzer.github.io/higgsfield-guides/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://uerzer.github.io/higgsfield-guides/01-higgsfield-credits-cost-per-video.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://uerzer.github.io/higgsfield-guides/02-higgsfield-image-to-video-tutorial.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://uerzer.github.io/higgsfield-guides/03-higgsfield-camera-presets-explained.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://uerzer.github.io/higgsfield-guides/04-higgsfield-character-consistency.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://uerzer.github.io/higgsfield-guides/05-higgsfield-vs-going-direct.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://uerzer.github.io/higgsfield-guides/06-higgsfield-pricing-plans-compared.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://uerzer.github.io/higgsfield-guides/07-higgsfield-vs-runway.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://uerzer.github.io/higgsfield-guides/08-higgsfield-text-to-video-tutorial.html</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>
