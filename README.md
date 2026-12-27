@@ -17,14 +17,11 @@ Edit a guide in `content/`, rebuild, commit both source and `docs/`.
 
 ## Affiliate status
 
-Not yet joined. Apply: https://higgsfield.ai/affiliate
-Until an affiliate link is issued and swapped in, all Higgsfield links are
-plain official links (placeholder referral slots) and earn the author
-nothing; every page discloses this. After joining, swap `REF` in
-`build.py` and content placeholders, and update disclosure to the real
-terms (starting tier 10% per program terms at scaffold time — re-verify).
+Joined. Affiliate link: https://higgsfield.ai?fpr=uer-160650
+All Higgsfield links on the site use this affiliate link, and every page
+discloses that the author may earn a commission.
 
 ## Disclosure
 
-Not in the Higgsfield affiliate program yet; placeholder links earn
-nothing. Prices/credits change — verify on higgsfield.ai.
+Higgsfield links are affiliate links; the author may earn a commission.
+Prices/credits change — verify on higgsfield.ai.

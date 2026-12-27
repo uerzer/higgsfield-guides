@@ -3,16 +3,16 @@ title: "Higgsfield vs Going Direct to Kling or Runway: When an Aggregator Wins"
 slug: 05-higgsfield-vs-going-direct
 target_keyword: higgsfield vs kling
 status: draft-ready
-referral_link: "PLACEHOLDER — plain official link until affiliate approval"
+referral_link: "https://higgsfield.ai?fpr=uer-160650"
 ---
 
 # Higgsfield vs Going Direct to Kling or Runway: When an Aggregator Wins
 
-> Disclosure: this site is not yet in the Higgsfield affiliate program, so the Higgsfield links here are plain official links and earn the author nothing. If an affiliate link is added later, this notice will say so. Prices, models and credit costs change constantly — compare current pricing pages before subscribing anywhere.
+> Disclosure: the Higgsfield links on this page are affiliate links, and the author may earn a commission if you subscribe through them. Prices, models and credit costs change constantly — compare current pricing pages before subscribing anywhere.
 
 Higgsfield is an aggregator: one subscription and one credit balance across many third-party video models, plus its own tools (DoP image-to-video, camera presets, Cinema Studio). Kling, Runway and others sell their own models direct. Neither route is simply cheaper — they suit different working patterns. Here is how to decide without trusting anyone's stale price table, including this one.
 
-**[Open Higgsfield (official site) →](https://higgsfield.ai/)**
+**[Open Higgsfield (official site) →](https://higgsfield.ai?fpr=uer-160650)**
 
 ## When the aggregator wins
 
@@ -32,6 +32,6 @@ Pick one representative shot. Price it both ways with the same formula: price pe
 
 **Can I mix both routes?** Yes, and many creators do: aggregator for range and presets, one direct plan for the workhorse model. Just count total monthly burn honestly.
 
-**Is this page affiliated?** Not yet — see the disclosure at the top. That is also why this guide gives you a formula instead of a verdict.
+**Is this page affiliated?** Yes — the Higgsfield links here are affiliate links; see the disclosure at the top. That is also why this guide gives you a formula instead of a verdict.
 
-**[Compare current plans on higgsfield.ai →](https://higgsfield.ai/)**
+**[Compare current plans on higgsfield.ai →](https://higgsfield.ai?fpr=uer-160650)**

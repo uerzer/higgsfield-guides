@@ -3,16 +3,16 @@ title: "Higgsfield Camera Presets Explained: Which Move for Which Shot"
 slug: 03-higgsfield-camera-presets-explained
 target_keyword: higgsfield camera presets explained
 status: draft-ready
-referral_link: "PLACEHOLDER — plain official link until affiliate approval"
+referral_link: "https://higgsfield.ai?fpr=uer-160650"
 ---
 
 # Higgsfield Camera Presets Explained: Which Move for Which Shot
 
-> Disclosure: this site is not yet in the Higgsfield affiliate program, so the Higgsfield links here are plain official links and earn the author nothing. If an affiliate link is added later, this notice will say so. Prices and credit costs change — check higgsfield.ai before subscribing.
+> Disclosure: the Higgsfield links on this page are affiliate links, and the author may earn a commission if you subscribe through them. Prices and credit costs change — check higgsfield.ai before subscribing.
 
 A camera preset is a ready-made camera move you pick from a menu instead of describing motion in words. Higgsfield's Camera Controls gallery lists dozens of them, from Dolly In to Bullet Time. The mistake beginners make is picking the most dramatic move; the move should match what the shot is for. This guide groups the presets by job.
 
-**[Open Higgsfield (official site) →](https://higgsfield.ai/)**
+**[Open Higgsfield (official site) →](https://higgsfield.ai?fpr=uer-160650)**
 
 ## Push in and pull back: emphasis and reveal
 
@@ -36,6 +36,6 @@ For shots that must cut together, keep the same preset family, lens feel and lig
 
 **Why did my orbit warp the subject?** The model invented the unseen side. Shorten the arc or choose a subject whose back you do not mind being imagined.
 
-**Is this page affiliated?** Not yet — see the disclosure at the top.
+**Is this page affiliated?** Yes — the Higgsfield links here are affiliate links; see the disclosure at the top.
 
-**[Browse camera controls on higgsfield.ai →](https://higgsfield.ai/)**
+**[Browse camera controls on higgsfield.ai →](https://higgsfield.ai?fpr=uer-160650)**

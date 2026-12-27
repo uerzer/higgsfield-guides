@@ -3,16 +3,16 @@ title: "Higgsfield Image to Video: Your First Clip, Step by Step"
 slug: 02-higgsfield-image-to-video-tutorial
 target_keyword: higgsfield image to video tutorial
 status: draft-ready
-referral_link: "PLACEHOLDER — plain official link until affiliate approval"
+referral_link: "https://higgsfield.ai?fpr=uer-160650"
 ---
 
 # Higgsfield Image to Video: Your First Clip, Step by Step
 
-> Disclosure: this site is not yet in the Higgsfield affiliate program, so the Higgsfield links here are plain official links and earn the author nothing. If an affiliate link is added later, this notice will say so. Prices and credit costs change — check higgsfield.ai before subscribing.
+> Disclosure: the Higgsfield links on this page are affiliate links, and the author may earn a commission if you subscribe through them. Prices and credit costs change — check higgsfield.ai before subscribing.
 
 Higgsfield's own image-to-video model is called DoP (Director of Photography). You give it one still image, pick a preset that defines the camera move or effect, describe the scene, and it generates a short directed shot. It needs a keyframe image — text alone will not do. Here is the shortest path to a first clip that does not waste credits.
 
-**[Open Higgsfield (official site) →](https://higgsfield.ai/)**
+**[Open Higgsfield (official site) →](https://higgsfield.ai?fpr=uer-160650)**
 
 ## Before you generate: the keyframe decides everything
 
@@ -32,6 +32,6 @@ Faces morphing mid-clip usually means the move was too ambitious for the frame �
 
 **How long is one clip?** A few seconds per generation. Longer scenes are edited together from several clips, which is normal film practice anyway.
 
-**Is this page affiliated?** Not yet — see the disclosure at the top.
+**Is this page affiliated?** Yes — the Higgsfield links here are affiliate links; see the disclosure at the top.
 
-**[Try image to video on higgsfield.ai →](https://higgsfield.ai/)**
+**[Try image to video on higgsfield.ai →](https://higgsfield.ai?fpr=uer-160650)**

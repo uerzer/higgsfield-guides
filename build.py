@@ -7,8 +7,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 CONTENT, OUT = ROOT / "content", ROOT / "docs"
-REF = "https://higgsfield.ai/"  # PLACEHOLDER: replace with approved affiliate link before publish
-SITE = "https://uerzer.github.io/higgsfield-guides"  # PLACEHOLDER: repo not created yet
+REF = "https://higgsfield.ai?fpr=uer-160650"  # approved Higgsfield affiliate link
+SITE = "https://uerzer.github.io/higgsfield-guides"
 CSS = ("body{font-family:system-ui,sans-serif;max-width:760px;margin:auto;padding:24px;"
        "line-height:1.6;color:#111}a{color:#0645ad}.disc,blockquote{background:#fff8e1;"
        "border:1px solid #e6c200;padding:12px;border-radius:8px;margin:16px 0}"
@@ -72,11 +72,9 @@ def page(title, desc, body, slug=""):
             f"<meta property=\"og:description\" content=\"{html.escape(desc)}\">"
             "<meta property=\"og:type\" content=\"article\">"
             f"<style>{CSS}</style></head><body>{body}"
-            "<footer><p class=\"disc\">Disclosure: this site is not yet in the Higgsfield "
-            "affiliate program and the Higgsfield links are plain official links (placeholder "
-            "referral slots). If an affiliate link is added, it will be marked here and may earn "
-            "the author a commission at no extra cost to you. Prices and credits change — check "
-            "higgsfield.ai before subscribing.</p></footer>"
+            "<footer><p class=\"disc\">Disclosure: the Higgsfield links on this site are "
+            "affiliate links, and the author may earn a commission if you subscribe through "
+            "them. Prices and credits change — check higgsfield.ai before subscribing.</p></footer>"
             "</body></html>\n")
 
 
@@ -106,11 +104,10 @@ def main():
     nav = "".join(f'<li><a href="{s}.html">{html.escape(t)}</a></li>' for s, t in guides)
     index_body = (
         "<h1>Higgsfield Guides</h1>"
-        "<p class=\"disc\">Disclosure: not yet in the Higgsfield affiliate program — links "
-        "are plain official links (placeholder referral slots), earning the author nothing. "
-        "If that changes, this notice will say so before any affiliate link goes live.</p>"
+        "<p class=\"disc\">Disclosure: the Higgsfield links on this site are affiliate "
+        "links, and the author may earn a commission if you subscribe through them.</p>"
         f"<p><a href=\"{REF}\" rel=\"sponsored noopener\"><strong>"
-        "Open Higgsfield (official site, placeholder referral slot) →</strong></a></p>"
+        "Open Higgsfield →</strong></a></p>"
         f"<nav><ul>{nav}</ul></nav>")
     (OUT / "index.html").write_text(page(
         "Higgsfield Guides — AI Video Credits, Camera Presets, Workflows",

@@ -3,16 +3,16 @@ title: "Higgsfield Credits Explained: What One Usable Video Really Costs"
 slug: 01-higgsfield-credits-cost-per-video
 target_keyword: higgsfield credits cost per video
 status: draft-ready
-referral_link: "PLACEHOLDER — plain official link until affiliate approval"
+referral_link: "https://higgsfield.ai?fpr=uer-160650"
 ---
 
 # Higgsfield Credits Explained: What One Usable Video Really Costs
 
-> Disclosure: this site is not yet in the Higgsfield affiliate program, so the Higgsfield links here are plain official links and earn the author nothing. If an affiliate link is added later, this notice will say so. Prices and credit costs change — check higgsfield.ai before subscribing.
+> Disclosure: the Higgsfield links on this page are affiliate links, and the author may earn a commission if you subscribe through them. Prices and credit costs change — check higgsfield.ai before subscribing.
 
 Higgsfield sells plans as a monthly credit balance, and each generation spends credits depending on the model, duration and resolution. The number that matters is not the credit cost on the Generate button — it is the cost per **usable** clip, after the takes you throw away. This guide shows the maths so you can price a project before you subscribe.
 
-**[Open Higgsfield (official site) →](https://higgsfield.ai/)**
+**[Open Higgsfield (official site) →](https://higgsfield.ai?fpr=uer-160650)**
 
 ## The three numbers you need
 
@@ -32,6 +32,6 @@ Draft cheap, finish expensive: test composition and motion at the shortest durat
 
 **Is the cheapest plan enough to start?** For learning presets and keeper rates, yes. Upgrade when credits, not ideas, become the bottleneck for a month in a row.
 
-**Is this page affiliated?** Not yet — see the disclosure at the top. The maths above works the same either way.
+**Is this page affiliated?** Yes — the Higgsfield links here are affiliate links; see the disclosure at the top. The maths above works the same either way.
 
-**[Check current plans on higgsfield.ai →](https://higgsfield.ai/)**
+**[Check current plans on higgsfield.ai →](https://higgsfield.ai?fpr=uer-160650)**

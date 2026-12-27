@@ -3,16 +3,16 @@ title: "Same Character in Every Scene: A Higgsfield Consistency Workflow"
 slug: 04-higgsfield-character-consistency
 target_keyword: higgsfield character consistency
 status: draft-ready
-referral_link: "PLACEHOLDER — plain official link until affiliate approval"
+referral_link: "https://higgsfield.ai?fpr=uer-160650"
 ---
 
 # Same Character in Every Scene: A Higgsfield Consistency Workflow
 
-> Disclosure: this site is not yet in the Higgsfield affiliate program, so the Higgsfield links here are plain official links and earn the author nothing. If an affiliate link is added later, this notice will say so. Prices and credit costs change — check higgsfield.ai before subscribing.
+> Disclosure: the Higgsfield links on this page are affiliate links, and the author may earn a commission if you subscribe through them. Prices and credit costs change — check higgsfield.ai before subscribing.
 
 The fastest way an AI short film falls apart is the lead character changing face between scenes. No tool guarantees identity across generations, but a disciplined workflow gets you close enough that viewers follow the story instead of the morphing. The core principle: lock everything you can before you animate anything.
 
-**[Open Higgsfield (official site) →](https://higgsfield.ai/)**
+**[Open Higgsfield (official site) →](https://higgsfield.ai?fpr=uer-160650)**
 
 ## Lock the stills first
 
@@ -36,6 +36,6 @@ Consistency is bought with retakes, so price it honestly: if matching scenes dro
 
 **How many retakes is normal?** For a matched face across scenes, several per scene is ordinary. If you are past that, change the staging, not just the seed.
 
-**Is this page affiliated?** Not yet — see the disclosure at the top.
+**Is this page affiliated?** Yes — the Higgsfield links here are affiliate links; see the disclosure at the top.
 
-**[Start with a keyframe on higgsfield.ai →](https://higgsfield.ai/)**
+**[Start with a keyframe on higgsfield.ai →](https://higgsfield.ai?fpr=uer-160650)**
