@@ -12,6 +12,12 @@ Draft guard: frontmatter `status: draft-unpublished` (or unpublished/draft/
 hidden) is NEVER built, listed, or sitemapped, and any stale HTML for it is
 removed from docs/. `status: draft-ready` is the published state of the
 live guides 01-08.
+
+Calculator pages: frontmatter `type: calculator` injects the raw HTML
+fragment calculators/<slug>.html at the body's {{CALCULATOR}} placeholder
+(after Markdown rendering, so all other source stays HTML-escaped) and adds
+SoftwareApplication JSON-LD to the schema graph. A missing fragment or
+placeholder fails the build loudly instead of publishing a broken page.
 """
 import html, json, re
 from email.utils import format_datetime
@@ -20,6 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 CONTENT, OUT = ROOT / "content", ROOT / "docs"
+CALC = ROOT / "calculators"
 REF = "https://higgsfield.ai?fpr=uer-160650"  # approved Higgsfield affiliate link
 SITE = "https://uerzer.github.io/higgsfield-guides"
 SITE_NAME = "Higgsfield Guides"
@@ -250,16 +257,29 @@ def main():
                     break
         lastmod = datetime.fromtimestamp(
             path.stat().st_mtime, timezone.utc).strftime("%Y-%m-%d")
-        parsed.append((slug, title, desc, body, lastmod))
-    guides = [(s, t) for s, t, d, b, lm in parsed]
-    for i, (slug, title, desc, body, lastmod) in enumerate(parsed):
+        parsed.append((slug, title, desc, body, lastmod, meta))
+    guides = [(s, t) for s, t, d, b, lm, m in parsed]
+    for i, (slug, title, desc, body, lastmod, meta) in enumerate(parsed):
         url = f"{SITE}/{slug}.html"
         rel = [parsed[(i + k) % len(parsed)] for k in (1, 2, 3)]
         related = "<h2>Related guides</h2><ul>" + "".join(
             f'<li><a href="{r[0]}.html">{html.escape(r[1])}</a></li>' for r in rel) + "</ul>"
         crumb = (f'<nav aria-label="breadcrumb"><a href="index.html">{SITE_NAME}</a>'
                  f' &rsaquo; {html.escape(title)}</nav>')
-        html_body = crumb + md_to_html(body) + related + '\n<p><a href="index.html">← All guides</a></p>'
+        body_html = md_to_html(body)
+        is_calculator = meta.get("type", "").strip().lower() == "calculator"
+        if is_calculator:
+            fragment_path = CALC / f"{slug}.html"
+            if not fragment_path.exists():
+                raise FileNotFoundError(
+                    f"{slug}: type: calculator but fragment {fragment_path} is missing")
+            if "<p>{{CALCULATOR}}</p>" not in body_html:
+                raise ValueError(
+                    f"{slug}: type: calculator but body has no {{{{CALCULATOR}}}} placeholder")
+            body_html = body_html.replace(
+                "<p>{{CALCULATOR}}</p>",
+                fragment_path.read_text(encoding="utf-8").strip(), 1)
+        html_body = crumb + body_html + related + '\n<p><a href="index.html">← All guides</a></p>'
         graph = [
             {"@type": "Article", "headline": title, "description": desc or title,
              "url": url, "mainEntityOfPage": url, "inLanguage": "en",
@@ -272,6 +292,18 @@ def main():
         for extra in (faq_schema(body), howto_schema(title, desc or title, body)):
             if extra:
                 graph.append(extra)
+        if is_calculator:
+            graph.append({
+                "@type": "SoftwareApplication", "name": title,
+                "description": desc or title, "url": url, "inLanguage": "en",
+                "applicationCategory": "FinanceApplication",
+                "operatingSystem": "Web browser",
+                "browserRequirements": "Requires JavaScript for live updates; "
+                                       "default results are shown without it",
+                "isAccessibleForFree": True,
+                "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+                "publisher": {"@type": "Organization", "name": SITE_NAME,
+                              "url": f"{SITE}/"}})
         (OUT / f"{slug}.html").write_text(
             page(title, desc or title, html_body, slug, graph), encoding="utf-8")
     nav = "".join(f'<li><a href="{s}.html">{html.escape(t)}</a></li>' for s, t in guides)
@@ -290,9 +322,9 @@ def main():
     (OUT / "index.html").write_text(page(
         INDEX_TITLE, INDEX_DESC, index_body, schema=index_schema), encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
-    newest = max(lm for s, t, d, b, lm in parsed)
+    newest = max(lm for s, t, d, b, lm, m in parsed)
     urls = [(f"{SITE}/", newest)] + [(f"{SITE}/{s}.html", lm)
-                                      for s, t, d, b, lm in parsed]
+                                      for s, t, d, b, lm, m in parsed]
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -308,7 +340,7 @@ def main():
             "the author may earn a commission if readers subscribe through them. "
             "Prices and credit costs change — check higgsfield.ai before subscribing.", "",
             "## Guides", ""]
-    llms += [f"- [{t}]({SITE}/{s}.html): {d}" for s, t, d, b, lm in parsed]
+    llms += [f"- [{t}]({SITE}/{s}.html): {d}" for s, t, d, b, lm, m in parsed]
     llms += ["", "## Optional", "",
              f"- [Sitemap]({SITE}/sitemap.xml): all published guides",
              f"- [RSS feed]({SITE}/feed.xml): new and updated guides",
@@ -320,7 +352,7 @@ def main():
         "<pubDate>" + format_datetime(
             datetime.strptime(lm, "%Y-%m-%d").replace(tzinfo=timezone.utc)) + "</pubDate>"
         "<description>" + html.escape(d or t) + "</description></item>\n"
-        for s, t, d, b, lm in parsed)
+        for s, t, d, b, lm, m in parsed)
     (OUT / "feed.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<rss version="2.0"><channel>'
