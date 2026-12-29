@@ -28,15 +28,15 @@ Then apply the formula from [ElevenLabs pricing: cost per minute](16-elevenlabs-
 
 ## Categories to shortlist
 
-**Realism-first text-to-speech**
+**Realism-first text-to-speech** — natural delivery is the priority.
 
-**Creator/video-suite voiceovers**
+**Creator/video-suite voiceovers** — voice inside your editing tool.
 
-**API-first voice platforms**
+**API-first voice platforms** — generate at volume from code.
 
-**Open-source / self-hosted voices**
+**Open-source / self-hosted voices** — no per-minute fee, you run the model.
 
-**Human voiceover marketplaces**
+**Human voiceover marketplaces** — a person records it, slowest and dearest per minute.
 
 ## Red flags
 
@@ -52,11 +52,11 @@ For a channel-level budget, see [AI voiceover for YouTube cost](18-ai-voiceover-
 
 ### What is the cheapest ElevenLabs alternative?
 
+There is no honest single answer without your script and keeper rate. Benchmark to beat: ElevenLabs Creator at about $0.18 per gross minute (December 2026). Run the same-script test above on any alternative.
+
 ### Should I switch for a lower monthly price?
 Switch only if the same script produces equal or better kept minutes, rights are clear, and migration time is worth the saving.
 
 ### Are free AI voices good enough?
 Sometimes for drafts and short clips. Check watermark, commercial rights, export quality, and whether free credits cover a full publishable video.
 
-### What should I verify before publishing this guide?
-Every competitor name, price, credit allowance, licence term, and feature claim, dated and sourced from the vendor page.

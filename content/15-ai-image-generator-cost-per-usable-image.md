@@ -34,7 +34,7 @@ Illustrative arithmetic only (not a price claim for any tool): suppose a month c
 - Pick real jobs, not test prompts: listings, thumbnails, posts, or covers you genuinely need.
 - Per tool, log generations attempted, images kept, and fixing minutes. A simple spreadsheet is enough.
 
-Decide by threshold: lowest cost per keeper across your five common jobs, fixing under X minutes each. Head-to-head: [Nano Banana vs Midjourney](./02-nano-banana-vs-midjourney.html).
+Decide by threshold: lowest cost per keeper across your five common jobs, fixing time you can accept per image. Head-to-head: [Nano Banana vs Midjourney](./02-nano-banana-vs-midjourney.html).
 
 ## What "good" looks like
 

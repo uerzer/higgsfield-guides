@@ -16,7 +16,7 @@ referral_link: "https://higgsfield.ai?fpr=uer-160650"
 
 ## Answer first
 
-The best AI video generator by cost per clip has the lowest **monthly price ÷ publishable clips kept before credits expire** — not the lowest headline plan. Higgsfield's December 2026 snapshot was Starter $19/270 credits, Plus $59/1,200, Ultra $129/3,000, with no rollover. Whether Kling or Runway beats that needs their current verified prices plus your retry rate.
+The best AI video generator by cost per clip has the lowest **monthly price ÷ publishable clips kept before credits expire** — not the lowest headline plan. Higgsfield's December 2026 snapshot was Starter $19/270 credits, Plus $59/1,200, Ultra $129/3,000, with no rollover. Kling Standard was $8.80/month for 660 credits in the same snapshot; whether it beats Higgsfield for you depends on your retry rate.
 
 Try Higgsfield: [Higgsfield](https://higgsfield.ai?fpr=uer-160650?fpr=uer-160650)
 
@@ -60,9 +60,9 @@ Judge it against what the clip earns, time saved, or stock footage replaced. An 
 
 Only if you use enough of its 3,000 snapshot credits before expiry. Low usage makes it worse than Starter.
 
-### Why are Kling and Runway prices missing?
+### What does Kling cost per clip?
 
-This staged guide must not invent them. Insert verified, dated prices before publication.
+Kling Standard was $8.80/month for 660 credits in the December 2026 snapshot, credits expiring after 31 days. Divide $8.80 by the publishable clips you actually keep in a month for your real cost per clip.
 
 ### How often recheck?
 

@@ -17,7 +17,7 @@ referral_link: "https://higgsfield.ai?fpr=uer-160650"
 
 ## What "pricing" means here
 
-The same model may be reachable through a free tier, a paid consumer Gemini plan, or a developer/API route billed by usage. Name your route before comparing:
+The same model may be reachable through a free tier, a paid consumer Gemini plan, or a developer/API route billed by usage. Name your route before comparing: free in Gemini app within limits (refresh every 5 hours, weekly cap); Google AI Plus $4.99/month doubles limits; AI Pro $19.99/month quadruples them; Gemini API from $0.0336 per 1K image, Nano Banana Pro $0.134 per 1K/2K, no free API tier.
 
 
 
@@ -40,6 +40,7 @@ Track attempts, keepers, and fixing minutes for a week, then compare: [Nano Bana
 ## FAQ
 
 **Is Nano Banana free?**
+Yes, within limits in the Gemini app — usage refreshes every 5 hours up to a weekly cap, with no fixed image count published. Paid plans raise the limits; the API has no free tier.
 
 **Editing or creating from scratch?**
 Editing and consistency: change scene, outfit, background, or style while the subject stays recognisable. Test on your own reference before paying.

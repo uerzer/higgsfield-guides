@@ -64,7 +64,7 @@ No single winner without your clip type and verified prices. Test Kling for valu
 
 ### Is there a cheaper alternative?
 
-Possibly, but prove it with current prices and cost per usable clip. This guide does not invent Kling or Runway prices.
+Kling Standard was $8.80/month for 660 credits in the December 2026 snapshot, below Higgsfield Starter at $19/month. Whether it is cheaper for you depends on attempts per publishable clip — run the same-prompt test above.
 
 ### Do Higgsfield credits roll over?
 

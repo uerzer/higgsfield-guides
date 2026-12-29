@@ -33,6 +33,7 @@ Credits expire and do not roll over. That is the key line: a smaller plan you fu
 
 ## Kling pricing
 
+December 2026 snapshot: Standard $8.80/month for 660 credits, Pro $32.56 for 3,000, Premier 18K $181.99 for 18,000, Ultra+ $544.99 for 57,000. Monthly credits expire after 31 days; the free Basic plan has no commercial licence. Verify on Kling's pricing page before buying.
 
 ## Fair comparison formula
 
@@ -56,7 +57,7 @@ See also [Higgsfield alternatives](./higgsfield-alternatives.html) and [best AI 
 
 ### Is Higgsfield cheaper than Kling?
 
-Unproven without current Kling prices. Compare cost per usable clip, including retries.
+On headline price, Kling Standard ($8.80/month) undercuts Higgsfield Starter ($19/month) in the December 2026 snapshot, but credits per clip differ by model and settings. Compare cost per usable clip on the same job before deciding.
 
 ### Do Higgsfield credits roll over?
 

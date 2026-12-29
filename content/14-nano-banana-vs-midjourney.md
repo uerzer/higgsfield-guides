@@ -25,7 +25,7 @@ They fail differently: editing can mangle text and logos; originating can drift 
 
 ## Compare cost per keeper, not sticker price
 
-Fill in verified figures before comparing anything:
+Verified December 2026 figures: Nano Banana free within limits, Google AI Plus $4.99/month, AI Pro $19.99/month, API from $0.0336 per 1K image; Midjourney Basic $10, Standard $30, Pro $60, Mega $120 monthly.
 
 
 **Free-intent warning:** Many searches for both tools really mean "can I get this free?" Free access, where it exists, is capped and changeable. Test on it; do not build a workflow or client promise on it.

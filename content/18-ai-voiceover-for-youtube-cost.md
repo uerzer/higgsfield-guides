@@ -22,8 +22,10 @@ Videos per month × average finished minutes. Example: 8 videos × 10 minutes = 
 Divide by keeper rate. At a 50% keeper rate: 80 ÷ 0.5 = 160 gross minutes of generation. At 33%: about 242 gross minutes.
 
 **Step 3: Characters and credits**
+Gross minutes × ~1,000 characters per minute = characters; at 1 credit per character that is also your credit need. 160 gross minutes ≈ 160,000 credits.
 
 **Step 4: Plan fit**
+Match credits to a plan — Creator's 121,000 credits cover about 121 gross minutes, so 160 gross minutes needs a bigger plan, a better keeper rate, or fewer finished minutes.
 
 **Step 5: Add hidden costs**
 Script writing, pronunciation fixes, audio cleanup, captions, music licensing, thumbnail time, and re-uploads if a line is wrong. AI voice is cheap; a broken video is not.
@@ -40,6 +42,7 @@ Highest credit burn. Long scripts expose pacing, repetition, and name errors. Sp
 Numbers, product names, and URLs cause re-records. Build a pronunciation list and test it before generating the full script.
 
 **Story / documentary**
+Long finished minutes and emotional range; pronunciation and pacing re-records dominate cost.
 
 ## Keep costs down without hurting quality
 
@@ -58,7 +61,11 @@ Finished minutes × your cost per finished minute. Calculate cost per finished m
 
 ### Is a subscription cheaper than pay-as-you-go?
 
+Subscription wins when you use most of the credits before they expire; pay-as-you-go wins for occasional videos. Divide by kept minutes either way.
+
 ### Can I use AI voiceover commercially on YouTube?
+
+Commercial use depends on your plan's licence terms — check them on the vendor's pricing page before publishing monetised videos.
 
 ### What is a good keeper rate?
 Track your own baseline first. Improving from 33% to 50% cuts gross generation needed for the same finished minutes by about one-third.

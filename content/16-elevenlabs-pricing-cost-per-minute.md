@@ -51,8 +51,11 @@ Compare that result with [ElevenLabs alternatives](17-elevenlabs-alternatives.ht
 
 ### Is ElevenLabs Creator $22/month?
 
+Yes — $22/month for 121,000 credits in the December 2026 snapshot ($220/year annually), before tax.
+
 ### How many minutes do I get?
-It depends on credits, model rate, characters per minute, and keeper rate. Use gross minutes × keeper rate, not the headline credit number.
+
+At 1 credit per character and roughly 1,000 credits per finished minute, Creator is about 121 gross minutes, about $0.18 per gross minute before retakes. Your usable minutes are gross minutes × keeper rate. It depends on credits, model rate, characters per minute, and keeper rate. Use gross minutes × keeper rate, not the headline credit number.
 
 ### Why is my real cost higher than expected?
 Usually re-records and unused credits. Track kept minutes for one week; that is your real denominator.
