@@ -1,0 +1,45 @@
+<main>
+<h1>Creator AI Stack Cost Calculator</h1>
+<p class="sub">Short answer: one finished faceless video costs your video + image + voice subscriptions divided by finished videos, corrected for keeper rate. Defaults below: $59 video plan, $20 image plan, $22 voice plan, 30 finished videos a month = <strong>$3.37 per finished video</strong> before wasted generations. Change any number.</p>
+<p class="warn">Staged preview. Prices are editable examples, not live quotes. Check current pricing before subscribing. Affiliate disclosure: links on the published version may earn a commission.</p>
+
+<div class="card"><h2>Your stack</h2><div class="grid">
+<div><label>AI video plan $/month</label><input id="video" type="number" value="59" min="0" step="1"></div>
+<div><label>AI image plan $/month</label><input id="image" type="number" value="20" min="0" step="1"></div>
+<div><label>AI voice plan $/month</label><input id="voice" type="number" value="22" min="0" step="1"></div>
+<div><label>Finished videos / month</label><input id="videos" type="number" value="30" min="1" step="1"></div>
+<div><label>Keeper rate % (usable ÷ generated)</label><input id="keeper" type="number" value="25" min="1" max="100" step="1"></div>
+<div><label>Clips per finished video</label><input id="clips" type="number" value="10" min="1" step="1"></div>
+</div></div>
+
+<div class="card"><h2>Result</h2>
+<p class="big" id="perVideo">$3.37 / finished video</p>
+<table>
+<tr><th>Line</th><th>Value</th></tr>
+<tr><td>Total stack / month</td><td id="total">$101</td></tr>
+<tr><td>Generations needed / month (keeper-corrected)</td><td id="gens">1,200</td></tr>
+<tr><td>Cost per usable clip (video plan only)</td><td id="perClip">$0.20</td></tr>
+<tr><td>Videos needed to break even at $5 revenue/video</td><td id="breakeven">21</td></tr>
+</table>
+<p>Formula: cost per finished video = (video + image + voice plans) ÷ finished videos. Generations = videos × clips ÷ keeper rate. Credits that expire unused raise the real number: if you use half your credits, double the video line.</p>
+</div>
+
+<div class="card"><h2>How to use this</h2>
+<p>1. Enter what you actually pay, not list price. 2. Count finished videos you publish, not drafts. 3. Keeper rate under 25% while learning is normal; it is the biggest lever. 4. If cost per finished video is above revenue per video, cut a subscription before buying a bigger one.</p>
+<p>Keep reading: <a href="../video/03-best-ai-video-generator-cost-per-clip.html">best AI video generator by cost per clip</a> · <a href="../image/03-ai-image-generator-cost-per-usable-image.html">cost per usable image</a> · <a href="../voice/03-ai-voiceover-for-youtube-cost.html">AI voiceover cost for YouTube</a></p>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+function calc(){
+ const v=+$('video').value||0,i=+$('image').value||0,vo=+$('voice').value||0;
+ const n=Math.max(1,+$('videos').value||1),k=Math.min(100,Math.max(1,+$('keeper').value||25))/100;
+ const clips=Math.max(1,+$('clips').value||1),total=v+i+vo;
+ $('perVideo').textContent='$'+(total/n).toFixed(2)+' / finished video';
+ $('total').textContent='$'+total.toFixed(0);
+ $('gens').textContent=Math.round(n*clips/k).toLocaleString();
+ $('perClip').textContent='$'+(v/(n*clips)).toFixed(2);
+ $('breakeven').textContent=Math.ceil(total/5);
+}
+document.querySelectorAll('input').forEach(el=>el.addEventListener('input',calc));calc();
+</script>
+</main>
